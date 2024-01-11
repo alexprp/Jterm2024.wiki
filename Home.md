@@ -2,7 +2,7 @@ Welcome to the J-term 2024 wiki!
 
 # Teaching Teams
 ## Duke 
-  * Amy Schmid - PI
+  * Amy Schmid - Professor in Biology
   * Mar Martinez-Pastor - Senior Scientist in Schmid lab
   * Alex Phillips - Postdoctoral Associate in the Schmid lab
   * Andrew Soborowski - Grad student in Computational Biology Program
