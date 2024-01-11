@@ -42,8 +42,8 @@ Welcome to the J-term 2024 wiki!
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 17 (Schmid Lab @ Duke)
-  * Morning, 9:00 am: Finalize experiment design, select Team names, and set up plates (Mar et al)
-  * Afternoon, 1:30 pm: Prepare cells, load into plates, and start experiment (Mar et al.)
+  * Morning, 9:00 am: Finalize experiment design, select Team names, set up plates, and grow archaea (Mar et al)
+  * Afternoon, 1:00 pm: Switch to Gibert lab to work with protists (Andrea et al.)
   * Homework
       - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
