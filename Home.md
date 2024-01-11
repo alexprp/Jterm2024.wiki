@@ -6,6 +6,10 @@ Welcome to the J-term 2024 wiki!
   * Mar Martinez-Pastor - Senior Scientist in Schmid lab
   * Alex Phillips - Postdoctoral Associate in the Schmid lab
   * Andrew Soborowski - Grad student in Computational Biology Program
+  * Andrea Yammine - Laboratory Manager in the Gibert lab
+  * Anna Mackey - Grad student in Molecular Genetics and Microbiology
+  * Connor Larmore - Grad student in University Programs in Genetics and Genomics
+  * Samantha Phelps - Grad student in Toxicology and Environmental Health
 
 ## NCSSM team
   * Jenny Wang - Faculty
@@ -27,19 +31,19 @@ Welcome to the J-term 2024 wiki!
 <!---For Tuesday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).--->
 
 ## Tue, Jan 16
-  * Morning, 8:30 am: Intro to microbiology & growth curves (Mar)
+  * Morning, 8:30 am: Intro to microbiology & growth curves (Mar & Connor)
       - [slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides-rev.pptx)
       - [Extremophiles short article to discuss together](https://github.com/amyschmid/Jterm2023/raw/master/2020-Schmid-Cell-snapshot.pdf)
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
-  * Afternoon, 2:00 pm: Scientific paper discussion (Alex)  
+  * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Anna)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/raw/master/2023_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 17 (Schmid Lab @ Duke)
-  * Morning, 9:00 am: Finalize experiment design, select Team names, and set up plates (Mar)
-  * Afternoon, 1:30 pm: Prepare cells, load into plates, and start experiment (Mar)
+  * Morning, 9:00 am: Finalize experiment design, select Team names, and set up plates (Mar et al)
+  * Afternoon, 1:30 pm: Prepare cells, load into plates, and start experiment (Mar et al.)
   * Homework
       - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
@@ -58,18 +62,18 @@ Welcome to the J-term 2024 wiki!
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
 ## Fri, Jan 19
-  * Morning, 9:00 am: Work on data analysis. (Andrew)
+  * Morning, 9:00 am: Work on data analysis. (Andrew & Anna)
     - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
     - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
-  * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sam)
+  * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sam & Andrew)
   * Homework
     - data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
     - Download and explore the experiment [data]() and [metadata]() files
 
 ## Mon, Jan 22
-  * Morning: Data analysis - start moving toward making figures for the poster (Andrea)
-  * Afternoon: Scientific Poster Workshop (Sam)
+  * Morning: Data analysis - start moving toward making figures for the poster (Andrea et al.)
+  * Afternoon: Scientific Poster Workshop (Sam et al.)
       - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
   * Homework
     - Start planning posters, download template
@@ -77,17 +81,17 @@ Welcome to the J-term 2024 wiki!
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
 ## Tue, Jan 23
-  * Morning: Work on posters (Connor)
+  * Morning: Work on posters (Connor et al.)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: Work on posters, try to finish up poster drafts (Connor) 
+  * Afternoon: Work on posters, try to finish up poster drafts (Connor et al.) 
   * Homework
       - Continue working on poster
 
 ## Wed, Jan 24
    * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Andrew)
    * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (Katie).
-       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Alex: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Alex: alex.phillips@duke.edu. No larger than 3x4 feet in size.
 
 ## Thur, Jan 25
 * Poster session -  1:00 pm, NCSSM 
