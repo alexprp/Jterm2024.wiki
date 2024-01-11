@@ -38,14 +38,15 @@ Welcome to the J-term 2024 wiki!
   * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Anna)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
-      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/raw/master/2023_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
+      - Read through the archaea [protocol worksheet](https://github.com/alexprp/Jterm2024/blob/master/2024_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
+      - Read through the eukaryote [protocol worksheet](https://github.com/alexprp/Jterm2024/blob/master/J-Term_TPC_Tetra.docx).
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 17 (Schmid Lab @ Duke)
   * Morning, 9:00 am: Finalize experiment design, select Team names, set up plates, and grow archaea (Mar et al)
   * Afternoon, 1:00 pm: Switch to Gibert lab to work with protists (Andrea et al.)
   * Homework
-      - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
+      - Complete the archaeal [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx) and protist [post experiment worksheet](https://github.com/alexprp/Jterm2024/blob/master/J-Term_TPC_Tetra.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 18
