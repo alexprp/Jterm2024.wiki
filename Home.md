@@ -70,7 +70,6 @@ Welcome to the J-term 2024 wiki!
   * Homework
     - data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
-    - Download and explore the experiment [data]() and [metadata]() files
 
 ## Mon, Jan 22
   * Morning: Data analysis - start moving toward making figures for the poster (Andrea et al.)
