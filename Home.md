@@ -35,7 +35,7 @@ Welcome to the J-term 2024 wiki!
       - [slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides-rev.pptx)
       - [Extremophiles short article to discuss together](https://github.com/amyschmid/Jterm2023/raw/master/2020-Schmid-Cell-snapshot.pdf)
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
-  * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Anna)  
+  * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Sam)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the archaea [protocol worksheet](https://github.com/alexprp/Jterm2024/blob/master/2024_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
