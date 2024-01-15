@@ -43,7 +43,7 @@ Welcome to the J-term 2024 wiki!
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 17 (Schmid Lab @ Duke)
-  * Morning, 9:00 am: Finalize experiment design, select Team names, set up plates, and grow archaea (Mar et al)
+  * Morning, 9:00 am: Finalize experiment design, select Team names, set up plates, and grow archaea (Mar et al.)
   * Afternoon, 1:00 pm: Switch to Gibert lab to work with protists (Andrea et al.)
   * Homework
       - Complete the archaeal [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx) and protist [post experiment worksheet](https://github.com/alexprp/Jterm2024/blob/master/J-Term_TPC_Tetra.docx)
@@ -72,8 +72,8 @@ Welcome to the J-term 2024 wiki!
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
 
 ## Mon, Jan 22
-  * Morning: Data analysis - start moving toward making figures for the poster (Andrea et al.)
-  * Afternoon: Scientific Poster Workshop (Sam et al.)
+  * Morning: Data analysis - start moving toward making figures for the poster (Andrea & Sandrew)
+  * Afternoon: Scientific Poster Workshop (Sam & Anna)
       - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
   * Homework
     - Start planning posters, download template
@@ -81,16 +81,16 @@ Welcome to the J-term 2024 wiki!
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
 ## Tue, Jan 23
-  * Morning: Work on posters (Connor et al.)
+  * Morning: Work on posters (Connor & Andrea)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: Work on posters, try to finish up poster drafts (Connor et al.) 
+  * Afternoon: Work on posters, try to finish up poster drafts (Connor & Alex) 
   * Homework
       - Continue working on poster
 
 ## Wed, Jan 24
-   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Andrew)
-   * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (Katie).
+   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Andrew & Connor)
+   * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (Andrew & Sam).
        - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Alex: alex.phillips@duke.edu. No larger than 3x4 feet in size.
 
 ## Thur, Jan 25
