@@ -32,7 +32,8 @@ Welcome to the J-term 2024 wiki!
 
 ## Tue, Jan 16
   * Morning, 8:30 am: Intro to microbiology & growth curves (Mar & Connor)
-      - [slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides-rev.pptx)
+      - [Microbiology and growth slides](https://github.com/alexprp/Jterm2024/blob/master/session%202%20%20J-TERM%202022.pdf)
+      - [Growth slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides-rev.pptx)
       - [Extremophiles short article to discuss together](https://github.com/amyschmid/Jterm2023/raw/master/2020-Schmid-Cell-snapshot.pdf)
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
   * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Sam)  
