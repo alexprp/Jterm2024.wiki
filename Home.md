@@ -12,7 +12,7 @@ Welcome to the J-term 2024 wiki!
   * Samantha Phelps - Grad student in Toxicology and Environmental Health
 
 ## NCSSM team
-  * Jenny Wang - Faculty
+  * Jenny Wang - Faculty, Chemistry
  
 # Assigned Readings
  * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2014. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
