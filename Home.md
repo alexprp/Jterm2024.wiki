@@ -38,6 +38,7 @@ Welcome to the J-term 2024 wiki!
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
   * Afternoon, 2:00 pm: Scientific paper discussion (Alex & Sam)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
+      - [Some slides about scientific papers](https://github.com/alexprp/Jterm2024/blob/master/Papers.pptx)
   * Homework:
       - Read through the archaea [protocol worksheet](https://github.com/alexprp/Jterm2024/blob/master/2024_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
       - Read through the eukaryote [protocol worksheet](https://github.com/alexprp/Jterm2024/blob/master/J-Term_TPC_Tetra.docx).
