@@ -4,7 +4,7 @@ Welcome to the J-term 2024 wiki!
 ## Duke 
   * Amy Schmid - Professor in Biology
   * Mar Martinez-Pastor - Senior Scientist in Schmid lab
-  * Alex Phillips - Postdoctoral Associate in the Schmid lab
+  * Alex Phillips - Postdoctoral Associate in the Schmid lab, course organizer alex.phillips@duke.edu
   * Andrew Soborowski - Grad student in Computational Biology Program
   * Andrea Yammine - Laboratory Manager in the Gibert lab
   * Anna Mackey - Grad student in Molecular Genetics and Microbiology
