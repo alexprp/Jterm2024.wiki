@@ -57,6 +57,9 @@ Welcome to the J-term 2024 wiki!
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
+      - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
+      - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
+
  
   * Homework:
   * additional R resources:
@@ -66,8 +69,6 @@ Welcome to the J-term 2024 wiki!
     
 ## Fri, Jan 19
   * Morning, 9:00 am: Work on data analysis. (Andrew & Anna)
-    - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
-    - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
   * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sam & Andrew)
   * Homework
     - data analysis
