@@ -57,6 +57,7 @@ Welcome to the J-term 2024 wiki!
       - Download and prepare your R environment, introduction to R (Alex & Anna)
   * Afternoon, 1:30 pm: Analysis of growth data using R studio (Alex & Anna)
       - [R script for plotting protist data](https://github.com/alexprp/Jterm2024/blob/master/2024_tetrahymena_temp_response_curve.R)
+      - [Example protist data](https://github.com/alexprp/Jterm2024/blob/master/Tetra_TPC_24h.csv)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
