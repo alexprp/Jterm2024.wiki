@@ -55,7 +55,7 @@ Welcome to the J-term 2024 wiki!
   * Morning, 9:00 am: Data analysis intro: spreadsheets and graphs
       - Download the [spreadsheet template](https://github.com/alexprp/Jterm2024/blob/master/TetraTPC_template.xlsx) and fill in your protist data.
       - Download and prepare your R environment, introduction to R (Alex & Anna)
-  * Afternoon, 1:30 pm: Analysis of growth data using R studio (Anna & Anna)
+  * Afternoon, 1:30 pm: Analysis of growth data using R studio (Alex & Anna)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
