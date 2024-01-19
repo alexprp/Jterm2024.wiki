@@ -73,6 +73,7 @@ Welcome to the J-term 2024 wiki!
     
 ## Fri, Jan 19
   * Morning, 9:00 am: Work on data analysis. (Andrew & Anna)
+    - [Download Growth Data from Wednesday](https://github.com/alexprp/Jterm2024/blob/master/Jterm2024_haloferax_data.xls)
   * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sam & Andrew)
   * Homework
     - data analysis
