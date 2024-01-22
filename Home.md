@@ -46,6 +46,7 @@ Welcome to the J-term 2024 wiki!
 
 ## Wed, Jan 17 (Schmid Lab @ Duke)
   * Morning, 9:00 am: Finalize experiment design, select Team names, set up plates, and grow archaea (Mar et al.)
+      - (Link to microscopy images)[https://github.com/alexprp/Jterm2024/tree/master/2024_Haloferax_microscopy]
   * Afternoon, 1:00 pm: Switch to Gibert lab to work with protists (Andrea et al.)
   * Homework
       - Complete the archaeal [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx) and protist [post experiment worksheet](https://github.com/alexprp/Jterm2024/blob/master/J-Term_TPC_Tetra.docx)
