@@ -98,7 +98,7 @@ Welcome to the J-term 2024 wiki!
       - Continue working on poster
 
 ## Wed, Jan 24
-   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Andrew & Connor)
+   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Andrew)
    * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (Andrew & Sam).
        - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Alex: alex.phillips@duke.edu. No larger than 3x4 feet in size.
 
